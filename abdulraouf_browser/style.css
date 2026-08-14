@@ -1,0 +1,83 @@
+body {
+    body {
+    font-family: 'Segoe UI', sans-serif;
+    /* ضع هنا اسم صورتك، ومثلاً سميناها bg.jpg */
+    background-image: url('bg.jpg');
+    background-size: cover;          /* لتغطية الشاشة بالكامل */
+    background-position: center;     /* لتوسيط الصورة */
+    background-repeat: no-repeat;    /* لمنع تكرار الصورة */
+    background-attachment: fixed;    /* لثبات الخلفية عند التمرير */
+    color: #fff;
+    padding: 20px;
+}
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #2c2c2c;
+    color: white;
+    box-sizing: border-box;
+}
+
+button {
+    background: #b71c1c;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d32f2f;
+}
+
+.admin-login-box {
+    margin-top: 20px;
+}
+
+.btn-admin {
+    background: #1976d2;
+    margin-top: 5px;
+}
+
+.btn-admin:hover {
+    background: #1565c0;
+}
+
+.admin-section {
+    margin-top: 30px;
+    display: none;
+    border-top: 2px solid #b71c1c;
+    padding-top: 20px;
+}
+
+.card {
+    background: #252525;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-right: 5px solid #b71c1c;
+}
+
+.card button {
+    width: auto;
+    padding: 8px 15px;
+    margin-top: 5px;
+}

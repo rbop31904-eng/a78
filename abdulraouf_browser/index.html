@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سيرفر الحوزليق - نظام التقديم</title>
+    <!-- ربط ملف الـ CSS الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>تقديم الدراة - سيرفر الحوزليق</h2>
+    <form id="submitForm">
+        <input type="text" id="name" placeholder="الاسم الكامل" required>
+        <input type="number" id="age" placeholder="العمر" required>
+        <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+        <textarea id="reason" placeholder="لماذا تريد الانضمام؟" rows="4" required></textarea>
+        <button type="submit">إرسال الطلب</button>
+    </form>
+
+    <div class="admin-login-box">
+        <input type="password" id="pass" placeholder="كلمة مرور الإدارة">
+        <button onclick="login()" class="btn-admin">دخول الإدارة</button>
+    </div>
+
+    <div id="adminPanel" class="admin-section">
+        <h3>لوحة تحكم عبد الرؤوف (الطلبات)</h3>
+        <div id="requests"></div>
+    </div>
+</div>
+
+<!-- ربط ملف الـ JavaScript الخارجي -->
+<script src="script.js"></script>
+</body>
+</html>
